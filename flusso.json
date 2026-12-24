@@ -1,0 +1,12 @@
+{
+  "schema": "flusso.strategy/v1",
+  "name": "Equity sentiment evidence review",
+  "summary": "Assess narrative, positioning and market psychology as of the supplied date while identifying unsupported claims.",
+  "kind": "prompt",
+  "markets": [
+    "equities"
+  ],
+  "strategyType": "market_observation",
+  "decision": "ai",
+  "prompt": "prompts/behavioral-sentiment-analysis.md"
+}
